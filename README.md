@@ -39,9 +39,9 @@ Para detener el servicio, ejecuta `docker compose -f docker-compose.edge-functio
 
 ## Codelab para estudiantes
 
-Elige la [ruta local con Docker](https://epanchanaf.github.io/tinyprice-codelab/?modo=local#step-0) o la [ruta en la nube con Supabase](https://epanchanaf.github.io/tinyprice-codelab/?modo=nube#step-0). Ambas incluyen 16 pasos y una demo sin credenciales.
+Elige la [ruta local con Docker](https://epanchanaf.github.io/tinyprice-codelab/?modo=local#step-0), [Supabase Cloud](https://epanchanaf.github.io/tinyprice-codelab/?modo=nube#step-0) o [Google Cloud Run](https://epanchanaf.github.io/tinyprice-codelab/?modo=google#step-0). Las tres incluyen 16 pasos y una demo sin credenciales.
 
-Para seguir el laboratorio, abre `codelab-tinyprice/reference` como proyecto independiente en Android Studio. Si la carpeta está vacía, ejecuta `git submodule update --init --recursive` desde la raíz. La referencia educativa comienza con datos de ejemplo y añade un acceso temporal para la nube. Los comandos anteriores corresponden a la app principal.
+Para seguir el laboratorio, abre `codelab-tinyprice/reference` como proyecto independiente en Android Studio. Si la carpeta está vacía, ejecuta `git submodule update --init --recursive` desde la raíz. La referencia educativa comienza con datos de ejemplo y añade un acceso temporal para los servidores alojados. La ruta de Google Cloud incluye configuración de presupuesto, despliegue y retirada de recursos. Los comandos anteriores corresponden a la app principal.
 
 ## Desarrollo
 
