@@ -1,5 +1,7 @@
 # IATinyFish · TinyPrice
 
+[![CI](https://github.com/epanchanaf/IATinyFish/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/epanchanaf/IATinyFish/actions/workflows/ci.yml)
+
 TinyPrice es una app Android para comparar precios, gastos de envío y disponibilidad de productos. La interfaz está hecha en Kotlin con Jetpack Compose. Para buscar ofertas reales, una función local de Supabase usa TinyFish Search para encontrar tiendas y TinyFish Agent para verificar las páginas de producto.
 
 ## Probar la app sin credenciales
@@ -42,6 +44,12 @@ Para detener el servicio, ejecuta `docker compose -f docker-compose.edge-functio
 - [Codelab TinyPrice](https://github.com/epanchanaf/tinyprice-codelab) con una implementación didáctica independiente. Si clonaste sin submódulos, ejecuta `git submodule update --init --recursive` para obtenerlo. La app se compila sin el codelab.
 
 Ejecuta las pruebas unitarias con `./gradlew :app:testDebugUnitTest`. Antes de enviar una contribución, revisa los archivos que vas a publicar y excluye credenciales, claves de firma y configuraciones locales.
+
+### Integración continua y secretos
+
+GitHub Actions valida Docker Compose, compila la app con datos de ejemplo y ejecuta las pruebas unitarias en cada cambio de `main` y en las solicitudes de incorporación a esa rama. El flujo no necesita una clave de TinyFish.
+
+GitHub puede bloquear envíos con secretos que reconoce. Después del envío, Gitleaks revisa el historial e incluye una regla para asignaciones directas de `TINYFISH_API_KEY`. Si tienes Gitleaks instalado, puedes revisar los cambios preparados antes de hacer un commit con `gitleaks git --staged --redact=100`. Si publicas una clave por accidente, revócala y genera otra.
 
 ## Licencia
 

@@ -1,0 +1,11 @@
+title = "IATinyFish"
+
+[extend]
+useDefault = true
+
+[[rules]]
+id = "tinyfish-api-key"
+description = "Clave de TinyFish asignada directamente"
+keywords = ["tinyfish_api_key"]
+regex = '''(?i)\bTINYFISH_API_KEY["']?[ \t]*[:=][ \t]*["']?([a-z0-9_./+=-]{8,})'''
+secretGroup = 1
