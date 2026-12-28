@@ -1,0 +1,3 @@
+[submodule "codelab-tinyprice"]
+	path = codelab-tinyprice
+	url = https://github.com/epanchanaf/tinyprice-codelab.git
